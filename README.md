@@ -43,9 +43,10 @@ previous name, Neon Wave.
 - Use the built-in equalizer and Classic or Adaptive Automix.
 - Select **Adaptive (v2)** in Player settings for a separate transition planner
   that checks several overlap lengths, avoids strong beat and voice collisions,
-  and adds a restrained space echo only to suitable sustained endings. Classic
+  and adds a restrained space echo on sustained endings or a beat-locked drop
+  where the rhythm supports it. Classic
   and the original Adaptive mode remain available. The setup offers the same
-  timing choice.
+  timing choice. See [Adaptive v2 timing and offline audio checks](docs/adaptive-v2.md).
 - A compact album-art Automix popup while the widget is hidden, with a spinning
   vinyl disc and a 65–180% size control in Player settings. Preview it from
   settings or the tray menu. See
