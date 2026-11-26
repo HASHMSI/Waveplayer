@@ -50,7 +50,7 @@ public partial class MainWindow : Window
     private void StartPlaylistPlayback(bool fromEnd)
     {
         if (PlaylistSourcePicker.SelectedItem is not PlaylistSource source || source.Files.Count == 0) return;
-        _activeQueue = source.Files.ToList();
+        _activeQueue = CreatePlaybackQueue(source.Files);
         _activeQueueSourceId = source.Id;
         PlayLibraryTrack(fromEnd ? _activeQueue.Count - 1 : 0);
     }
@@ -77,7 +77,7 @@ public partial class MainWindow : Window
 
     private void PlayLibraryTrack(int index)
     {
-        if (_activeQueue.Count == 0) _activeQueue = _library.ToList();
+        if (_activeQueue.Count == 0) _activeQueue = CreatePlaybackQueue(_library);
         if (_activeQueue.Count == 0 || index < 0) return;
         index %= _activeQueue.Count;
         // Skip unreadable tracks so one bad file does not stall an entire playlist.
