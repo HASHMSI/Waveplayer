@@ -9,14 +9,14 @@ The illustration presents the features; the interface pictured is conceptual.
 
 ## Download
 
-[Download Waveplayer Setup for Windows](https://github.com/HASHMSI/Waveplayer/releases/latest/download/WaveplayerSetup.exe).
+[Download Waveplayer v1.1.3 for Windows](https://github.com/HASHMSI/Waveplayer/releases/download/v1.1.3/WavePlayerSetup.exe).
 This is the complete offline installer. It installs the player, then walks through
 colors, music folders, Automix, and visualizer choices. To replace an older version,
 exit Waveplayer from its tray menu and run the new setup; your preferences remain
 under `%LOCALAPPDATA%\NeonWave`.
 
-Releases from 1.1.0 onward provide the setup EXE as the only download. Automatic
-update checks are disabled in this version; install a later setup manually.
+The player checks for compatible update packages on launch. You can also install
+a verified update ZIP from Settings → System & Updates.
 
 [▶ Watch the introduction video](promo/Neon-Wave.mp4)
 
